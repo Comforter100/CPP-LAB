@@ -1,0 +1,21 @@
+#include <iostream>
+#include <fstream>
+using namespace std;
+
+int main() {
+    ofstream myfile("example.txt");
+
+    if(myfile.is_open()){
+        myfile << "This is a line. \n";
+        myfile << "This is another line.\n";
+        myfile.close();
+    }else{
+        cout << "Unable to open the file";
+    }
+    
+    if(myfile.is_open()){
+        cout <<"The file is open alredy";
+    }else{
+        cout << "The file is close!";
+    }
+}
